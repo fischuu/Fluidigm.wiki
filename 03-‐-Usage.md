@@ -304,6 +304,13 @@ The pipeline does not return a value. Instead, it creates output files in the sa
 
 In the basic usage, you can trigger the entire pipeline by running
 
+```{r, eval=FALSE}
+res <- fluidigmAnalysisWrapper(file="example_data.csv",
+                               map="example_data.map",
+                               y.marker="DBY7",
+                               x.marker=c("BICF2P",
+                                          "BICF2P",
+                                          "BICF2S23"),
+                               out="new_data")
 ```
-fluidigmAnalysisWrapper(file="path/to/your/file.csv", map="path/to/your/mapfile.map")
-```
+
