@@ -1,6 +1,4 @@
-# Installation
-
-## Cran (tba)
+# Cran (tba)
 The `Fluidigm` package is hosted on Cran and can be installed via
 
 ```{r, eval=FALSE}
